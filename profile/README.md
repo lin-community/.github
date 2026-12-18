@@ -2,9 +2,9 @@
 
 # Lin Community
 
-Community-maintained packages, tools, and ecosystem resources for the [**Lin**](https://github.com/mogud/lin) programming language.
+Community-maintained packages, tools, and ecosystem resources for the [**Lin**](https://github.com/linlang-dev/lin) programming language.
 
-[**Awesome Lin**](https://github.com/lin-community/awesome-lin) · [**Package Index**](https://mogud.github.io/lin-index/) · [**Lin Compiler**](https://github.com/mogud/lin) · [**Website & Docs**](https://mogud.github.io/lin/) · [**Wanted Issues**](https://github.com/lin-community/awesome-lin/issues)
+[**Awesome Lin**](https://github.com/lin-community/awesome-lin) · [**Package Index**](https://linlang-dev.github.io/lin-index/) · [**Lin Compiler**](https://github.com/linlang-dev/lin) · [**Website & Docs**](https://linlang-dev.github.io/lin/) · [**Wanted Issues**](https://github.com/lin-community/awesome-lin/issues)
 
 </div>
 
@@ -19,7 +19,7 @@ Community-maintained packages, tools, and ecosystem resources for the [**Lin**](
 ## Where to Start
 
 - **Explore & see what's missing:** Check [**awesome-lin**](https://github.com/lin-community/awesome-lin) for our curated list and industry-wide *Are We Ready Yet?* matrix.
-- **Browse or install packages:** Visit [**lin-index**](https://mogud.github.io/lin-index/) or run `lin search <name>` / `lin add lin-community/<name>`.
+- **Browse or install packages:** Visit [**lin-index**](https://linlang-dev.github.io/lin-index/) or run `lin search <name>` / `lin add lin-community/<name>`.
 - **Build something new:** Claim an open item in [**awesome-lin/issues**](https://github.com/lin-community/awesome-lin/issues), publish to `lin-index` via `lin publish`, and open a PR to list it.
 - **Transfer a package or join as a maintainer:** Open an issue in `awesome-lin` — if you maintain a useful general-purpose Lin library and want shared stewardship, we'd love to host it here.
 
@@ -27,8 +27,8 @@ Community-maintained packages, tools, and ecosystem resources for the [**Lin**](
 
 | Organization / Repo | Role |
 | :--- | :--- |
-| [`mogud/lin`](https://github.com/mogud/lin) | Official compiler, runtime, `core` / `std`, CLI toolchain, and language spec. |
-| [`mogud/lin-index`](https://github.com/mogud/lin-index) | Official static package registry (`lin search` / `lin add` / `lin publish`). |
+| [`linlang-dev/lin`](https://github.com/linlang-dev/lin) | Official compiler, runtime, `core` / `std`, CLI toolchain, and language spec. |
+| [`linlang-dev/lin-index`](https://github.com/linlang-dev/lin-index) | Official static package registry (`lin search` / `lin add` / `lin publish`). |
 | [`lin-community`](https://github.com/lin-community) | Community-maintained packages, tools, bindings, and `awesome-lin`. |
 
 ---
