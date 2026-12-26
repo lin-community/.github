@@ -1,0 +1,24 @@
+name: Feature Request / RFC
+description: Propose a new feature, API change, or ecosystem package improvement.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Motivation
+      description: What real use case does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Sketch the API or behavior change (note any breaking changes or FFI/unsafe impact).
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Optional alternatives or trade-offs.
+    validations:
+      required: false

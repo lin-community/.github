@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability (Private)
+    url: https://github.com/lin-community/.github/blob/main/SECURITY.md
+    about: Do NOT open public issues for security bugs. Report privately via GitHub Security Advisories or mogud@qq.com.
+  - name: Compiler / Stdlib Bugs (Upstream)
+    url: https://github.com/linlang-dev/lin/issues
+    about: Report compiler, runtime, std/core, formatter, or CLI bugs directly to linlang-dev/lin with a minimal repro.
+  - name: Package Index & Ecosystem
+    url: https://linlang-dev.github.io/packages/
+    about: Browse published Lin packages and documentation.

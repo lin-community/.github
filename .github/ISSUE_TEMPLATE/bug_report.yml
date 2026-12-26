@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a reproducible bug in this package or tool.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear and concise summary of what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction (<= 50 lines preferred)
+      description: Standalone `.lin` snippet or exact commands to reproduce.
+      render: lin
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual
+      description: Expected behavior and actual output (include full diagnostic codes such as `SEMxxx`/`BE0xx`/`PKGxxx`).
+    validations:
+      required: true
+  - type: input
+    id: frequency
+    attributes:
+      label: Reproduction Frequency
+      placeholder: e.g., Always (5/5) or Intermittent (~1/20, attach first failure log)
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: |
+        - `lin --version` (or `lin doctor`):
+        - Package version / commit:
+        - Host OS, arch, and build flags:
+    validations:
+      required: true
